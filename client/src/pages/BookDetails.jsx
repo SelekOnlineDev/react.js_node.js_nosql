@@ -21,7 +21,7 @@ const BookDetails = () => {
   }, [id]);
 
   if (loading) return <p>Loading...</p>;
-  if (!book) return <p>Book not found</p>;
+
 
   return (
     <Container>
